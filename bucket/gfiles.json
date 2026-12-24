@@ -1,0 +1,46 @@
+{
+    "version": "0.1.0",
+    "description": "A file manager for Windows with the look of Files on the engine of Glint: tabs, panes, folder sizes, instant search and Git.",
+    "homepage": "https://github.com/Musiker15/GFiles",
+    "license": "MIT",
+    "notes": [
+        "GFiles updates itself through Scoop when you quit it (Settings > Info), or run 'scoop update gfiles'.",
+        "What you turned on in its settings (Win+E, folders, instant search) is taken out by 'scoop uninstall' too."
+    ],
+    "architecture": {
+        "64bit": {
+            "url": "https://github.com/Musiker15/GFiles/releases/download/v0.1.0/GFiles_0.1.0_x64-setup.exe#/dl.7z",
+            "hash": "f9348e690cf69d9b4dc658ed1a41c401b882063c23bd3d48d11a0a0e0545aa70"
+        }
+    },
+    "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
+    "uninstaller": {
+        "script": [
+            "if ($cmd -eq 'uninstall') {",
+            "    # Win+E, folders and File Explorer's menu go back to what had them. If that fails, the uninstall stops here, leaving",
+            "    # GFiles where they can still run it.",
+            "    $gone = Start-Process -FilePath (Join-Path (Split-Path $dir) 'current\\GFiles.exe') -ArgumentList '--remove-integration' -Wait -PassThru",
+            "    if ($gone.ExitCode -ne 0) { throw \"GFiles couldn't give Win+E and folders back. Turn both off in its settings, then uninstall it again.\" }",
+            "    # The instant search service runs from Program Files. An installed Glint uses the same one.",
+            "    $glint = (Test-Path 'HKCU:\\Software\\Microsoft\\Windows\\CurrentVersion\\Uninstall\\Glint') -or (Test-Path (Join-Path (Split-Path (Split-Path $dir)) 'glint'))",
+            "    if (-not $glint -and (Get-Service GlintIndex -ErrorAction SilentlyContinue)) {",
+            "        Start-Process \"$dir\\glint-index.exe\" -ArgumentList uninstall -Verb RunAs -Wait",
+            "    }",
+            "}"
+        ]
+    },
+    "shortcuts": [
+        [
+            "GFiles.exe",
+            "GFiles"
+        ]
+    ],
+    "checkver": "github",
+    "autoupdate": {
+        "architecture": {
+            "64bit": {
+                "url": "https://github.com/Musiker15/GFiles/releases/download/v$version/GFiles_$version_x64-setup.exe#/dl.7z"
+            }
+        }
+    }
+}
