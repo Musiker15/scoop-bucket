@@ -1,5 +1,5 @@
 {
-    "version": "0.1.0",
+    "version": "0.1.1",
     "description": "A file manager for Windows with the look of Files on the engine of Glint: tabs, panes, folder sizes, instant search and Git.",
     "homepage": "https://github.com/Musiker15/GFiles",
     "license": "MIT",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Musiker15/GFiles/releases/download/v0.1.0/GFiles_0.1.0_x64-setup.exe#/dl.7z",
-            "hash": "f9348e690cf69d9b4dc658ed1a41c401b882063c23bd3d48d11a0a0e0545aa70"
+            "url": "https://github.com/Musiker15/GFiles/releases/download/v0.1.1/GFiles_0.1.1_x64-setup.exe#/dl.7z",
+            "hash": "6dd8a767dd94b67c46e6cfbbe78a9e34a23c552b74e04481eeda07476503e3b1"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
