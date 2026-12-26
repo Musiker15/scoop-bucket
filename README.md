@@ -4,7 +4,7 @@ Programs by [Musiker15](https://github.com/Musiker15) for [Scoop](https://scoop.
 
 | Package | What it is |
 | :--- | :--- |
-| `gfiles` | [GFiles](https://github.com/Musiker15/GFiles), a file manager for Windows with the look of Files and the speed of Glint. It gets here with its first release. |
+| `gfiles` | [GFiles](https://github.com/Musiker15/GFiles), a fast file manager for Windows with tabs, previews, tags, cloud and SFTP connections, and folders with a password. |
 
 ```powershell
 scoop bucket add musiker15 https://github.com/Musiker15/scoop-bucket
