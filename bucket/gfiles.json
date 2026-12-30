@@ -1,5 +1,5 @@
 {
-    "version": "0.3.0",
+    "version": "0.4.0",
     "description": "A fast file manager for Windows with tabs, previews, tags, cloud and SFTP connections, and folders with a password.",
     "homepage": "https://github.com/Musiker15/GFiles",
     "license": "MIT",
@@ -9,8 +9,8 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Musiker15/GFiles/releases/download/v0.3.0/GFiles_0.3.0_x64-setup.exe#/dl.7z",
-            "hash": "cf151c7ee53cfd9e2cf447f50a7b7d64f4455e78741d57c8b60bb945e5491ba5"
+            "url": "https://github.com/Musiker15/GFiles/releases/download/v0.4.0/GFiles_0.4.0_x64-setup.exe#/dl.7z",
+            "hash": "a879ab95ec80fc679222a98157c81ef1ec22d087438b78a73ff24adbdd0d1206"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
