@@ -1,5 +1,5 @@
 {
-    "version": "0.5.0",
+    "version": "0.6.0",
     "description": "A fast file manager for Windows with tabs, previews, tags, cloud and SFTP connections, and folders with a password.",
     "homepage": "https://github.com/Musiker15/GFiles",
     "license": "MIT",
@@ -9,12 +9,12 @@
     ],
     "architecture": {
         "64bit": {
-            "url": "https://github.com/Musiker15/GFiles/releases/download/v0.5.0/GFiles_0.5.0_x64-setup.exe#/dl.7z",
-            "hash": "a4f006b74fd29bae8c871e405b66a7093138aa636b684155d5d6624ca61cd2b0"
+            "url": "https://github.com/Musiker15/GFiles/releases/download/v0.6.0/GFiles_0.6.0_x64-setup.exe#/dl.7z",
+            "hash": "8425a3d115a8ff62c4eef3cb6ecdb42a0d41aa472ff7621cab1a20b4fc5fbc41"
         },
         "arm64": {
-            "url": "https://github.com/Musiker15/GFiles/releases/download/v0.5.0/GFiles_0.5.0_arm64-setup.exe#/dl.7z",
-            "hash": "f8216c3ecf0c404af6f0aa05ac3dc908d9651b571a65b8694387449247182451"
+            "url": "https://github.com/Musiker15/GFiles/releases/download/v0.6.0/GFiles_0.6.0_arm64-setup.exe#/dl.7z",
+            "hash": "061fae938a640f3e2b9d217e9a1cd7717eea78f135cd76617200d03018c7df5f"
         }
     },
     "pre_install": "Remove-Item \"$dir\\`$PLUGINSDIR\", \"$dir\\uninstall.exe\" -Recurse -Force -ErrorAction SilentlyContinue",
